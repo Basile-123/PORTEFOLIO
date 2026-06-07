@@ -42,15 +42,3 @@ Une difficulté a été de prendre en main les outils de simulation et de compre
 ## Ce que j'ai appris
 
 J'ai appris qu'un réseau doit être organisé avec logique pour fonctionner correctement. Cette SAE m'a permis de mieux comprendre le rôle des adresses IP, des équipements et des tests de connectivité.
-
-## Preuves du travail réalisé
-
-Les fichiers présents dans ce dossier servent de traces concrètes du travail réalisé pendant la SAE.
-
-Ils peuvent contenir des documents de consigne, des captures d'écran, des comptes rendus, des livrables, des fichiers de configuration, du code ou des notes personnelles selon les éléments produits pendant le projet.
-
-## Trace et valorisation du travail
-
-Les fichiers présents dans ce dossier servent de preuves du travail réalisé pendant la SAE. Ils permettent de retrouver les consignes, les livrables, les captures, les essais ou les documents produits.
-
-Cette organisation m'aide à présenter mon travail de manière plus claire, comme dans une démarche de portfolio professionnel.
