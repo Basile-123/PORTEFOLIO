@@ -55,11 +55,3 @@ Ils peuvent contenir des documents de consigne, des captures d'écran, des compt
 Les fichiers présents dans ce dossier servent de preuves du travail réalisé pendant la SAE. Ils permettent de retrouver les consignes, les livrables, les captures, les essais ou les documents produits.
 
 Cette organisation m'aide à présenter mon travail de manière plus claire, comme dans une démarche de portfolio professionnel.
-
-## Fichiers présents dans ce dossier
-
-Le dossier contient un sous-dossier `livrables/` avec la présentation réalisée pour cette SAE. Si d'autres documents sont ajoutés plus tard, ils pourront être rangés dans `documents/`, `captures/` ou `notes-personnelles/`.
-
-## Améliorations possibles
-
-Avec plus de temps, je pourrais compléter ce dossier avec une synthèse plus détaillée des bonnes pratiques vues pendant la SAE et ajouter des exemples concrets de risques numériques.

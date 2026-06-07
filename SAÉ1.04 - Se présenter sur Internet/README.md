@@ -54,16 +54,3 @@ Ils peuvent contenir des documents de consigne, des captures d'écran, des compt
 Les fichiers présents dans ce dossier servent de preuves du travail réalisé pendant la SAE. Ils permettent de retrouver les consignes, les livrables, les captures, les essais ou les documents produits.
 
 Cette organisation m'aide à présenter mon travail de manière plus claire, comme dans une démarche de portfolio professionnel.
-
-## Fichiers présents dans ce dossier
-
-Le dossier contient :
-
-- `code/` pour le fichier CSS conservé ;
-- `captures/` pour les images et éléments visuels non sensibles.
-
-Les fichiers HTML, la photo de profil et l'image contenant des informations personnelles ont été déplacés dans `a_verifier_avant_publication/` avant une publication éventuelle, car ils contenaient un nom complet ou des éléments d'identité.
-
-## Améliorations possibles
-
-Avec plus de temps, je pourrais anonymiser les pages, corriger les informations trop personnelles et améliorer la présentation pour obtenir une version publiable plus propre.

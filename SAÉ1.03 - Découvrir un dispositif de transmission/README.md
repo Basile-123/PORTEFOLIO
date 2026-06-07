@@ -52,17 +52,3 @@ Ils peuvent contenir des documents de consigne, des captures d'écran, des compt
 Les fichiers présents dans ce dossier servent de preuves du travail réalisé pendant la SAE. Ils permettent de retrouver les consignes, les livrables, les captures, les essais ou les documents produits.
 
 Cette organisation m'aide à présenter mon travail de manière plus claire, comme dans une démarche de portfolio professionnel.
-
-## Fichiers présents dans ce dossier
-
-Le dossier contient :
-
-- `livrables/` pour la présentation ;
-- `configurations/` pour le fichier Packet Tracer ;
-- `Item/` pour les documents PDF déjà présents dans le dossier.
-
-Le dossier `Item/` a été conservé avec son nom d'origine pour ne pas modifier inutilement l'organisation existante.
-
-## Améliorations possibles
-
-Avec plus de temps, je pourrais ajouter une synthèse plus détaillée du dispositif étudié, avec un schéma ou une explication étape par étape de la transmission.

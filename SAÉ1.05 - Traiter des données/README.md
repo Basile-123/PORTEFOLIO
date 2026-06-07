@@ -53,18 +53,3 @@ Ils peuvent contenir des documents de consigne, des captures d'écran, des compt
 Les fichiers présents dans ce dossier servent de preuves du travail réalisé pendant la SAE. Ils permettent de retrouver les consignes, les livrables, les captures, les essais ou les documents produits.
 
 Cette organisation m'aide à présenter mon travail de manière plus claire, comme dans une démarche de portfolio professionnel.
-
-## Fichiers présents dans ce dossier
-
-Le dossier contient :
-
-- `code/` pour les scripts Python et PowerShell ;
-- `captures/` pour le logo ou les éléments visuels ;
-- `libs/` pour les bibliothèques déjà présentes dans le dossier ;
-- `livrables/` pour les futurs fichiers rendus ou supports non sensibles.
-
-Le fichier JSON de résultats et le support PDF ont été déplacés dans `a_verifier_avant_publication/`, car ils contenaient des chemins personnels ou des noms complets à vérifier avant publication.
-
-## Améliorations possibles
-
-Avec plus de temps, je pourrais ajouter une explication plus précise du rôle de chaque script, nettoyer les dépendances et préparer une version plus simple à exécuter sur un autre ordinateur.

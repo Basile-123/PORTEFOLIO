@@ -14,19 +14,6 @@ Ce dépôt me permet de garder une trace organisée de mes SAE et de montrer pro
 
 Chaque dossier correspond à une SAE. Les fichiers présents servent de preuves concrètes du travail réalisé : documents, livrables, captures, configurations, code ou notes. Cette organisation rend le dépôt plus lisible pour un professeur, un tuteur ou un recruteur.
 
-## Organisation du dépôt
-
-Le dépôt est organisé par SAE. Chaque dossier SAE garde ses fichiers de travail et contient un README qui explique le sujet, le contexte, les objectifs, les compétences travaillées et les preuves disponibles.
-
-Quand cela est utile, les fichiers sont rangés dans des sous-dossiers :
-
-- `documents/` : consignes, sujets ou documents de référence ;
-- `livrables/` : présentations, rapports ou fichiers rendus ;
-- `captures/` : images, captures d'écran ou éléments visuels ;
-- `code/` : scripts ou fichiers de programmation ;
-- `configurations/` : fichiers réseau, Packet Tracer, EVE-NG ou configurations ;
-- `notes-personnelles/` : brouillons et notes de préparation.
-
 ## SAE présentées
 
 - SAÉ1.01 - Sensibilisation à l'hygiène informatique et à la cybersécurité
@@ -79,11 +66,3 @@ Ils peuvent contenir :
 - les notes personnelles.
 
 Cette organisation permet de montrer le travail réalisé, mais aussi la progression entre le début et la fin de la SAE. L'objectif est de garder une trace claire et exploitable, dans une logique de portfolio professionnel.
-
-## Données personnelles
-
-Certains documents peuvent avoir été retirés des dossiers publics ou déplacés dans `a_verifier_avant_publication/` avant publication, afin d'éviter d'exposer des données personnelles.
-
-## Statut du dépôt
-
-Ce dépôt est en cours d'amélioration. Il sert à garder une trace de mon travail et pourra être complété au fur et à mesure avec des explications plus précises, des corrections et de nouveaux livrables.
