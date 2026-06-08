@@ -40,11 +40,7 @@ Dans les différents dossiers, on retrouve des traces de travail autour de plusi
 
 - réseaux informatiques ;
 - cybersécurité ;
-- transmission ;
 - web ;
-- données ;
-- documentation ;
-- outils numériques ;
 - Packet Tracer ;
 - EVE-NG ;
 - Python ;
