@@ -20,7 +20,7 @@ Cette SAE a été réalisée dans le cadre du semestre 1 du BUT Réseaux & Tél�
 
 Pendant cette SAE, j'ai travaillé sur des scripts Python et PowerShell liés au traitement de données. J'ai appris à organiser des fonctions, à afficher des résultats et à créer des éléments d'interface graphique.
 
-D'après `context.txt`, cette SAE a été intéressante car c'était ma première création d'interface graphique en Python. Elle m'a permis de découvrir une autre manière de présenter des résultats, plus visuelle qu'un simple affichage texte.
+Cette SAE a été intéressante car c'était ma première création d'interface graphique en Python. Elle m'a permis de découvrir une autre manière de présenter des résultats, plus visuelle qu'un simple affichage texte.
 
 ## Compétences développées
 
