@@ -22,7 +22,7 @@ Pendant cette SAE, j'ai travaillé sur une présentation en ligne. J'ai utilisé
 
 Cette SAE m'a permis de découvrir les bases du web et de mieux comprendre l'importance d'une image professionnelle. Elle m'a aussi fait réfléchir aux informations qu'il faut éviter de publier sans vérification.
 
-D'après `context.txt`, cette SAE a été intéressante, même si elle a aussi posé des questions sur la sensibilité de certaines informations personnelles. C'est pour cette raison que plusieurs fichiers ont été déplacés dans un dossier à vérifier avant publication.
+Cette SAE a été intéressante, même si elle a aussi posé des questions sur la sensibilité de certaines informations personnelles. C'est pour cette raison que plusieurs fichiers ont été déplacés dans un dossier à vérifier avant publication.
 
 ## Compétences développées
 
