@@ -9,23 +9,6 @@ D'après le référentiel national du BUT Réseaux & Télécommunications, les S
 
 ---
 
-## 🎯 Objectif du dépôt
-
-L'objectif de ce dépôt est de garder une trace claire et organisée de mon parcours.  
-Il ne sert pas seulement à stocker des fichiers : il me permet aussi d'expliquer ce que j'ai compris, ce que j'ai réalisé et comment chaque SAÉ m'a aidé à progresser.
-
-Ce portfolio montre donc :
-
-- mes travaux réalisés pendant le semestre 1 ;
-- les preuves concrètes de mon travail ;
-- les compétences développées dans les différentes UE ;
-- mon évolution dans la formation BUT R&T.
-
----
-
-## 📚 Mes UE du semestre 1
-
-Au semestre 1, mes travaux sont liés à trois grandes UE. Elles correspondent aux blocs de compétences principaux de la formation.
 
 ### 🛠️ UE1.1 — Administrer les réseaux et l'Internet
 
@@ -131,8 +114,3 @@ Pour chaque SAÉ, j'essaie d'expliquer ce que j'ai fait avec mes propres mots, d
 
 L'objectif est de montrer que je ne me contente pas de rendre un travail : je cherche aussi à comprendre ce que la SAÉ m'a apporté et comment elle m'aide à progresser dans mon parcours en Réseaux & Télécommunications.
 
----
-
-## 🔎 Source utilisée
-
-Les intitulés des UE, des SAÉ et des compétences sont basés sur le **programme national du BUT Réseaux & Télécommunications** publié par le Ministère de l'Enseignement supérieur, de la Recherche et de l'Innovation, ainsi que sur ma synthèse personnelle du semestre 1.
