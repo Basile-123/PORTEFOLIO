@@ -22,7 +22,7 @@ Pendant cette SAE, j'ai travaillé sur la sensibilisation à la cybersécurité.
 
 J'ai aussi compris que la sécurité informatique ne dépend pas seulement des outils techniques. Elle dépend aussi du comportement des utilisateurs et de leur capacité à repérer les situations à risque.
 
-D'après mon retour personnel dans `context.txt`, cette SAE a aussi été une première expérience de travail en groupe. Elle m'a permis de prendre du recul sur l'organisation et l'investissement de chacun dans un projet.
+Cette SAE a aussi été une première expérience de travail en groupe. Elle m'a permis de prendre du recul sur l'organisation et l'investissement de chacun dans un projet.
 
 ## Compétences développées
 
