@@ -12,7 +12,7 @@ Ce dépôt me sert à présenter mes travaux, mes fichiers, mes livrables et ma 
 
 Ce dépôt me permet de garder une trace organisée de mes SAE et de montrer progressivement les compétences que j'ai développées pendant ma formation. L'objectif n'est pas seulement de stocker des fichiers, mais aussi d'expliquer ce que j'ai fait, ce que j'ai compris et ce que chaque SAE m'a apporté.
 
-Chaque dossier correspond à une SAE. Les fichiers présents servent de preuves concrètes du travail réalisé : documents, livrables, captures, configurations, code ou notes. Cette organisation rend le dépôt plus lisible pour un professeur, un tuteur ou un recruteur.
+Chaque dossier correspond à une SAE. Les fichiers présents servent de preuves concrètes du travail réalisé : documents, livrables, captures, configurations, code ou notes. 
 
 ## SAE présentées
 
