@@ -20,7 +20,7 @@ Cette SAE a été réalisée pendant le semestre 1 du BUT Réseaux & Télécommu
 
 Pendant cette SAE, j'ai découvert les bases des réseaux informatiques. J'ai travaillé sur la communication entre machines, les équipements réseau et les fichiers de configuration.
 
-J'ai aussi découvert le logiciel EVE-NG, comme indiqué dans `context.txt`. Cette découverte m'a aidé à mieux comprendre comment on peut représenter et tester une topologie réseau dans un environnement de simulation.
+Cette découverte m'a aidé à mieux comprendre comment on peut représenter et tester une topologie réseau dans un environnement de simulation.
 
 Cette SAE m'a permis de progresser dans ma compréhension de l'adressage IP et des premiers tests de connectivité.
 
