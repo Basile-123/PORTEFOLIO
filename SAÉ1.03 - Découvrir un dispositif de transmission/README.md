@@ -20,7 +20,7 @@ Cette SAE a été réalisée dans le cadre du semestre 1 du BUT Réseaux & Tél�
 
 Pendant cette SAE, j'ai travaillé sur l'observation et la compréhension d'un dispositif de transmission. J'ai découvert comment différents éléments peuvent intervenir dans une chaîne de transmission.
 
-D'après `context.txt`, cette SAE a été celle que j'ai préférée, car elle m'a intéressé sur les aspects liés au Wi-Fi 4 et aux réseaux sans fil. Elle m'a permis de faire le lien entre les réseaux et la transmission d'informations.
+Cette SAE a été celle que j'ai préférée, car elle m'a intéressé sur les aspects liés au Wi-Fi 4 et aux réseaux sans fil. Elle m'a permis de faire le lien entre les réseaux et la transmission d'informations.
 
 ## Compétences développées
 
