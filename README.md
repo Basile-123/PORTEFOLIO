@@ -3,7 +3,7 @@
 ## 👋 Présentation
 
 Je m'appelle **Basile** et je suis étudiant en **BUT Réseaux & Télécommunications**.  
-Ce portfolio regroupe mes travaux réalisés pendant les **SAÉ du semestre 1**. Il me permet de présenter ce que j'ai fait, les notions que j'ai découvertes et les compétences que j'ai commencé à développer dans le domaine des réseaux, des télécommunications, de la cybersécurité et de l'informatique.
+Ce portfolio regroupe mes travaux réalisés pendant les SAE Il me permet de présenter ce que j'ai fait, les notions que j'ai découvertes et les compétences que j'ai commencé à développer dans le domaine des réseaux, des télécommunications, de la cybersécurité et de l'informatique.
 
 D'après le référentiel national du BUT Réseaux & Télécommunications, les SAÉ permettent de relier les ressources vues en cours à des situations concrètes. Dans ce portfolio, chaque dossier sert donc à montrer une partie de mon apprentissage avec des preuves de travail : documents, comptes rendus, configurations, captures, codes, livrables ou notes personnelles.
 
