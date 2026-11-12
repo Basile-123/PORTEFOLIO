@@ -1,0 +1,103 @@
+SAÉ 3.02 — SVG AUTORISÉ, TRAJECTOIRES SQLITE, IP SAISIE AU LANCEMENT
+
+Cette version tient compte de l'autorisation donnée par le professeur pour
+les outils SVG. Elle rétablit le plan vectoriel et l'extracteur SVG vers SQL.
+
+Modules utilisés
+- Interface : PySide6.QtWidgets, QtCore et QtGui.
+- Affichage SVG : PySide6.QtSvgWidgets, autorisé par le professeur.
+- Réseau : socket, select et json ; réception dans QThread avec signaux Qt.
+- Stockage et calculs : sqlite3, math et datetime.
+- Préparation SVG : xml.etree.ElementTree et pathlib, modules standard utilisés
+  par extraire_svg_sql.py pour lire le SVG et localiser ses fichiers.
+- requirements.txt fixe la version externe PySide6==6.11.2.
+
+Préparer les trajectoires
+Le fichier extraire_svg_sql.py est de nouveau fourni. Il lit les repères de
+couleur de carrefour_couleurs.svg puis crée ou actualise carrefour.db.
+Il n'a pas besoin de donnees_couleurs.py.
+
+python3 extraire_svg_sql.py
+
+La base est déjà fournie pour le premier lancement. Après une modification
+des repères du SVG, fermer la simulation, relancer l'extracteur puis relancer
+la simulation. Le lecteur prend en charge les commandes M, L et C et les
+translations utilisées par ce plan, avec contrôle des 12 trajectoires.
+
+Fonctionnement des fichiers
+- carrefour_couleurs.svg : fond vectoriel affiché directement ; fournit aussi
+  les repères de trajectoires et les emplacements visuels des feux.
+- carrefour.db : objets et segments extraits du SVG. La simulation y charge
+  les 12 trajectoires au démarrage, puis les anime en mémoire.
+- resultats.db : essais terminés. L'extracteur ne modifie pas cette base.
+- donnees_couleurs.py : retiré, car les trajectoires viennent bien de SQLite.
+- carrefour.png : inutile dans cette version ; aucun fond PNG n'est requis.
+
+Réseau le jour J
+Les IP sont configurées par l'organisateur. Le programme ne les impose pas.
+Les cartes internes des deux VM doivent être sur le même réseau interne
+VirtualBox, avec des IPv4 distinctes et compatibles. Le NAT sert à Internet.
+
+Sur Carrefour, relever l'IPv4 de la carte INTERNE, habituellement enp0s8 :
+
+ip -br address
+
+Ne pas prendre l'adresse de la carte NAT. Copier seulement l'adresse IPv4,
+sans le suffixe /24 ou autre masque.
+
+Dans le dossier du projet, activer l'environnement Python puis démarrer :
+
+source .venv/bin/activate
+python simulation.py
+
+Choisir le trafic et le mode avant la demande. Le serveur écoute sur toutes
+ses cartes IPv4, sans avoir besoin de connaître son IP dans le code.
+
+Sur Véhicule, copier uniquement le NOUVEAU client_urgence.py puis lancer :
+
+python3 client_urgence.py
+
+Saisir uniquement l'IP interne de Carrefour quand le client la demande.
+Le port UDP est fixé à 9999 dans le code : aucune question sur le port.
+La seule variable de destination est adresse_serveur. L'IP du véhicule n'est
+pas à saisir : le serveur répond à l'expéditeur du datagramme.
+
+simulation.py et simulation_opti.py : mode optimisé au départ.
+simulation_sans_opti.py : mode non optimisé au départ.
+Les trois lanceurs utilisent le même port 9999. Lancer une seule fenêtre à
+la fois et utiliser les boutons pour changer de mode.
+Une urgence n'est programmée que par une demande du client.
+
+Nettoyer un ancien dossier après installation de cette version
+Les fichiers devenus inutiles sont donnees_couleurs.py et carrefour.png.
+Le dossier __pycache__ peut être supprimé : Python le recrée si nécessaire.
+Les lanceurs simulation_opti.py et simulation_sans_opti.py sont facultatifs
+si la simulation est toujours démarrée avec simulation.py et ses boutons.
+Garder extraire_svg_sql.py, carrefour_couleurs.svg, carrefour.db, images/ et
+requirements.txt. Garder resultats.db pour préserver l'historique et .venv
+pour conserver l'installation Python existante.
+
+Installation Python si nécessaire
+Avec python3-venv et les dépendances système Qt déjà installés :
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+Le client Véhicule utilise seulement socket et json, sans dépendance externe.
+Pour tester les deux programmes sur un seul PC, saisir 127.0.0.1 dans le client.
+
+GitHub et historique
+Inclure carrefour.db, le SVG, les images et requirements.txt dans le dépôt.
+Le .gitignore fourni ignore resultats.db, les caches et .venv.
+Pour garder un ancien historique, fermer l'application puis copier uniquement
+son ancien resultats.db dans le nouveau dossier. Utiliser le carrefour.db livré
+avec cette version ou le reconstruire depuis son SVG.
+Les fichiers d'origine et le README existant n'ont pas été modifiés.
+
+Validation
+L'extraction du SVG, sa mise à jour en SQLite et la lecture des trajectoires
+sont contrôlées. Les règles de circulation, les deux modes et la saisie d'IP
+du client sont conservés. Les essais locaux du réseau utilisent des messages
+injectés ; l'échange UDP réel reste à vérifier sur les deux VM Debian, car un
+échange minimal indépendant expire dans cet environnement d'exécution.

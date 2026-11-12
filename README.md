@@ -53,15 +53,17 @@ Dans cette compétence, j'ai notamment travaillé sur :
 
 ## 📁 SAÉ présentées
 
-Ce dépôt contient les dossiers correspondant aux SAÉ du semestre 1 :
+Le dépôt est organisé par SAÉ :
 
 - **SAÉ1.01** — Sensibilisation à l'hygiène informatique et à la cybersécurité ;
 - **SAÉ1.02** — S'initier aux réseaux informatiques ;
 - **SAÉ1.03** — Découvrir un dispositif de transmission ;
 - **SAÉ1.04** — Se présenter sur Internet ;
-- **SAÉ1.05** — Traiter des données.
+- **SAÉ1.05** — Traiter des données ;
+- **SAÉ 2.03** — Mettre en place une solution informatique pour l’entreprise ;
+- [**SAÉ 3.02** — Simuler un carrefour connecté](SA%C3%89%203.02%20-%20Carrefour%20connect%C3%A9/README.md).
 
-Chaque dossier contient un `README.md` qui explique le travail réalisé pendant la SAÉ, ainsi que les fichiers qui servent de preuves.
+Les dossiers rassemblent les fiches de présentation et les livrables. La SAÉ 3.02 comprend le code, les diagrammes UML, la notice d’installation et les deux archives pour les VM.
 
 ---
 

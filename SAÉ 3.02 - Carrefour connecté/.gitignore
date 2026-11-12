@@ -1,0 +1,23 @@
+# Environnements et caches Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Historique local des essais
+resultats.db
+resultats.db-journal
+resultats.db-wal
+resultats.db-shm
+
+# La géométrie du carrefour est fournie dans le dépôt
+!carrefour.db
+
+# Images des VM hébergées sur Drive
+*.ova
+*.vdi
+*.vmdk
+
+# Fichiers temporaires
+~$*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+resultats.db
+resultats.db-journal
+resultats.db-wal
+resultats.db-shm
+
+# Géométrie nécessaire au démarrage de la simulation.
+!carrefour.db
