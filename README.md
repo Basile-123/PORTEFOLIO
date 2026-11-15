@@ -107,12 +107,3 @@ Dans les différents dossiers, on retrouve des traces de travail autour de plusi
 - PowerShell ;
 - PyQt.
 
----
-
-## 📌 Démarche de portfolio
-
-Ce portfolio est construit comme un suivi de progression.  
-Pour chaque SAÉ, j'essaie d'expliquer ce que j'ai fait avec mes propres mots, de montrer les fichiers produits et de faire le lien avec les compétences de la formation.
-
-L'objectif est de montrer que je ne me contente pas de rendre un travail : je cherche aussi à comprendre ce que la SAÉ m'a apporté et comment elle m'aide à progresser dans mon parcours en Réseaux & Télécommunications.
-
