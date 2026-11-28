@@ -1,44 +1,21 @@
-# SAÉ1.04 - Se présenter sur Internet
+# SAÉ 1.04 - Se présenter sur Internet
 
-## Présentation
+[← Retour au portfolio](../README.md)
 
-Cette SAE porte sur la création d'une présence en ligne. Elle m'a permis de réfléchir à la manière de me présenter sur Internet, à l'identité numérique et à l'importance de choisir les informations que l'on rend publiques.
+## Contexte et situation professionnelle
 
-## Contexte
+En première année, j’ai créé un site de présentation pour qu’une personne qui découvre mon profil puisse consulter ma formation, mes compétences et mes projets. J’ai préparé une version française et une version anglaise.
 
-Cette SAE a été réalisée pendant le semestre 1 du BUT Réseaux & Télécommunications. Elle avait pour objectif de produire une présentation personnelle ou professionnelle en utilisant les bases du web.
+### Ma contribution
 
-## Objectifs
+J’ai structuré le contenu en plusieurs pages HTML et utilisé une feuille CSS commune. Depuis l’accueil, j’ai créé des accès directs vers les sections sur mon parcours, mes projets et mes compétences. J’ai aussi ajouté un lien pour basculer d’une langue à l’autre.
 
-- Créer une présentation claire.
-- Comprendre l'identité numérique.
-- Organiser une page ou un contenu web.
-- Adapter son discours à un objectif professionnel.
-- Faire attention aux informations publiées en ligne.
+## Apprentissages critiques ciblés
 
-## Travail réalisé
+**Créer des outils et applications informatiques pour les R&T · BUT 1**
 
-Pendant cette SAE, j'ai travaillé sur une présentation en ligne. J'ai utilisé des fichiers HTML et CSS pour organiser du contenu, créer une structure de pages et présenter des informations de manière plus claire.
+- **AC13.04**. *Connaître l’architecture et les technologies d’un site Web*. J’ai relié les pages par des liens HTML et utilisé la même feuille CSS pour leur présentation. [Fiche nationale de la SAÉ, p. 71](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=71)
 
-Cette SAE m'a permis de découvrir les bases du web et de mieux comprendre l'importance d'une image professionnelle. Elle m'a aussi fait réfléchir aux informations qu'il faut éviter de publier sans vérification.
+## Description réflexive de mon activité
 
-Cette SAE a été intéressante, même si elle a aussi posé des questions sur la sensibilité de certaines informations personnelles. C'est pour cette raison que plusieurs fichiers ont été déplacés dans un dossier à vérifier avant publication.
-
-## Compétences développées
-
-- Créer une présentation claire.
-- Comprendre l'identité numérique.
-- Organiser un contenu web.
-- Adapter mon discours à un objectif professionnel.
-- Faire attention aux informations publiées en ligne.
-- Développer mon autonomie.
-- M'organiser dans plusieurs fichiers.
-- Expliquer simplement mon parcours et mes compétences.
-
-## Difficultés rencontrées
-
-Une difficulté a été de trouver le bon équilibre entre se présenter clairement et ne pas publier trop d'informations personnelles. Il fallait aussi organiser plusieurs pages et garder une structure cohérente.
-
-## Ce que j'ai appris
-
-J'ai appris qu'une présence en ligne doit être préparée avec attention. Cette SAE m'a permis de comprendre que le contenu, la forme et la confidentialité sont importants quand on veut présenter un profil de manière professionnelle.
+J’ai dû organiser plusieurs pages sans perdre le lecteur. Sur l’accueil français, le lien « Projets » vise directement la section `#portfolio` de ma page de projets. Sur l’accueil anglais, le menu envoie vers la page équivalente en anglais. Je peux modifier le style général dans `style.css` à un seul endroit. J’ai aussi compris qu’avant de mettre un CV en ligne, il faut relire ce qu’on donne à voir et vérifier que chaque information personnelle est utile à la présentation.

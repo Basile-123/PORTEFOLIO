@@ -1,109 +1,21 @@
 # 🌐 Portfolio SAÉ - BUT Réseaux & Télécommunications
 
-## 👋 Présentation
+Je m’appelle **Basile Jung**. Je suis en deuxième année de **BUT Réseaux & Télécommunications** à l’IUT de Colmar. Dans chaque fiche, j’explique ce que j’ai fait et ce que j’en ai retenu.
 
-Je m'appelle **Basile** et je suis étudiant en **BUT Réseaux & Télécommunications**.  
-Ce portfolio regroupe mes travaux réalisés pendant les SAE Il me permet de présenter ce que j'ai fait, les notions que j'ai découvertes et les compétences que j'ai commencé à développer dans le domaine des réseaux, des télécommunications, de la cybersécurité et de l'informatique.
+## 📁 Mes SAÉ
 
-D'après le référentiel national du BUT Réseaux & Télécommunications, les SAÉ permettent de relier les ressources vues en cours à des situations concrètes. Dans ce portfolio, chaque dossier sert donc à montrer une partie de mon apprentissage avec des preuves de travail : documents, comptes rendus, configurations, captures, codes, livrables ou notes personnelles.
+| Semestre | Projet | Ce que je présente |
+| --- | --- | --- |
+| S1 | [SAÉ 1.01 - Se sensibiliser à l’hygiène informatique et à la cybersécurité](SA%C3%891.01%20-%20Sensibilisation%20%C3%A0%20l%27hygi%C3%A8ne%20informatique%20et%20%C3%A0%20la%20cybers%C3%A9curit%C3%A9/README.md) | Expliquer des réflexes de sécurité à un public qui débute. |
+| S1 | [SAÉ 1.02 - S’initier aux réseaux informatiques](SA%C3%891.02%20-%20S%E2%80%99initier%20aux%20r%C3%A9seaux%20informatiques/README.md) | Configurer quatre VLAN et relier un commutateur à un routeur dans EVE-NG. |
+| S1 | [SAÉ 1.03 - Découvrir un dispositif de transmission](SA%C3%891.03%20-%20D%C3%A9couvrir%20un%20dispositif%20de%20transmission/README.md) | Étudier le câblage, l’alimentation PoE et la couverture d’un réseau Wi-Fi. |
+| S1 | [SAÉ 1.04 - Se présenter sur Internet](SA%C3%891.04%20-%20Se%20pr%C3%A9senter%20sur%20Internet/README.md) | Construire mon site de présentation en français et en anglais. |
+| S1 | [SAÉ 1.05 - Traiter des données](SA%C3%891.05%20-%20Traiter%20des%20donn%C3%A9es/README.md) | Classer les gros fichiers d’un dossier et afficher les résultats dans une interface Python. |
+| S2 | [SAÉ 2.03 - Mettre en place une solution informatique pour l’entreprise](SA%C3%89%202.03%20-%20Mettre%20en%20place%20une%20solution%20informatique%20pour%20l%E2%80%99entreprise/README.md) | Intégrer la gestion des catégories dans une application Django de gestion de drive. |
+| S3 | [SAÉ 3.02 - Carrefour connecté de Colmar](SA%C3%89%203.02%20-%20Carrefour%20connect%C3%A9/README.md) | Transformer un plan en trajectoires et comparer deux passages d’ambulance simulés. |
 
----
+## Ce que j’ai appris en projet
 
+En réseau, j’ai appris à séparer les postes en VLAN et à comprendre par où passent les trames. Avec le projet Wi-Fi de l’IUT, j’ai vu à quel point le signal peut changer d’une salle à l’autre. En programmation, j’ai commencé avec mon site en HTML et CSS. J’ai ensuite ajouté la gestion des catégories à notre appli Django, puis utilisé SQLite pour charger les trajectoires du carrefour.
 
-### 🛠️ UE1.1 — Administrer les réseaux et l'Internet
-
-Cette UE concerne les bases de l'administration réseau.  
-Elle m'a permis de commencer à comprendre le fonctionnement d'un réseau informatique, le rôle des équipements, les bases des systèmes numériques et les premières notions liées à la cybersécurité.
-
-Dans cette compétence, j'ai notamment travaillé sur :
-
-- la compréhension des réseaux informatiques ;
-- les bases de l'adressage et des échanges entre machines ;
-- l'utilisation d'outils et de commandes réseau ;
-- l'identification de problèmes simples ;
-- les bonnes pratiques d'hygiène informatique et de cybersécurité.
-
-### 🔌 UE1.2 — Connecter les entreprises et les usagers
-
-Cette UE porte sur la connexion des utilisateurs, des équipements et des infrastructures.  
-Elle m'a permis de mieux comprendre comment les machines communiquent entre elles et comment les supports de transmission permettent de transporter l'information.
-
-Dans cette compétence, j'ai notamment travaillé sur :
-
-- les supports de transmission ;
-- les notions de signal et de communication ;
-- le rôle du câblage et des équipements réseau ;
-- la connexion entre différents systèmes ;
-- la compréhension globale d'une infrastructure réseau.
-
-### 💻 UE1.3 — Créer des outils et applications informatiques pour les R&T
-
-Cette UE concerne la partie informatique appliquée aux réseaux et télécommunications.  
-Elle m'a permis de découvrir des outils numériques, de manipuler des données et de créer des productions simples comme des scripts, des pages web ou des petits programmes.
-
-Dans cette compétence, j'ai notamment travaillé sur :
-
-- les bases de la programmation ;
-- l'utilisation d'un système informatique et de ses outils ;
-- la création de pages web simples ;
-- le traitement et l'organisation de données ;
-- l'automatisation de certaines tâches simples.
-
----
-
-## 📁 SAÉ présentées
-
-Le dépôt est organisé par SAÉ :
-
-- **SAÉ1.01** — Sensibilisation à l'hygiène informatique et à la cybersécurité ;
-- **SAÉ1.02** — S'initier aux réseaux informatiques ;
-- **SAÉ1.03** — Découvrir un dispositif de transmission ;
-- **SAÉ1.04** — Se présenter sur Internet ;
-- **SAÉ1.05** — Traiter des données ;
-- **SAÉ 2.03** — Mettre en place une solution informatique pour l’entreprise ;
-- [**SAÉ 3.02** — Simuler un carrefour connecté](SA%C3%89%203.02%20-%20Carrefour%20connect%C3%A9/README.md).
-
-Les dossiers rassemblent les fiches de présentation et les livrables. La SAÉ 3.02 comprend le code, les diagrammes UML, la notice d’installation et les deux archives pour les VM.
-
----
-
-## 🧠 Compétences que j'ai développées
-
-Grâce aux différentes SAÉ, j'ai commencé à développer des compétences techniques et professionnelles importantes.
-
-### Compétences techniques
-
-- comprendre les bases des réseaux informatiques ;
-- repérer les risques liés à l'hygiène informatique ;
-- utiliser des outils de simulation ou de configuration réseau ;
-- comprendre les principes de transmission de l'information ;
-- créer des pages web simples ;
-- utiliser Python, PowerShell ou d'autres outils pour traiter des données ;
-- organiser des fichiers et produire des livrables propres.
-
-### Compétences professionnelles
-
-- travailler avec méthode ;
-- expliquer clairement un travail technique ;
-- garder des preuves de mes réalisations ;
-- être plus autonome ;
-- progresser dans ma façon de présenter un projet ;
-- prendre du recul sur ce que j'ai appris.
-
----
-
-## 🧩 Outils et notions rencontrés
-
-Dans les différents dossiers, on retrouve des traces de travail autour de plusieurs outils et notions :
-
-- réseaux informatiques ;
-- cybersécurité ;
-- transmission de données ;
-- systèmes numériques ;
-- web ;
-- Packet Tracer ;
-- EVE-NG ;
-- Python ;
-- PowerShell ;
-- PyQt.
-
+[Programme national du BUT Réseaux & Télécommunications](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=61)

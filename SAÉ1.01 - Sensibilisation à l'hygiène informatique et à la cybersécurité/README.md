@@ -1,45 +1,25 @@
-# SAÉ1.01 - Sensibilisation à l'hygiène informatique et à la cybersécurité
+# SAÉ 1.01 - Se sensibiliser à l’hygiène informatique et à la cybersécurité
 
-## Présentation
+[← Retour au portfolio](../README.md)
 
-Cette SAE porte sur les bases de l'hygiène informatique et de la cybersécurité. Elle m'a permis de découvrir des risques simples mais importants, comme les mots de passe faibles, la mauvaise gestion des données personnelles ou les comportements dangereux en ligne.
+## Contexte et situation professionnelle
 
-## Contexte
+En première année, notre groupe a préparé un support de sensibilisation à l’hygiène informatique. L’objectif était d’expliquer à des personnes qui débutent quels risques elles rencontrent dans leurs usages quotidiens et quels réflexes elles peuvent adopter.
 
-Cette SAE a été réalisée dans le cadre du semestre 1 du BUT Réseaux & Télécommunications. Elle avait pour but de sensibiliser aux bonnes pratiques de sécurité informatique, avec un niveau adapté à un début de formation.
+### Ma contribution
 
-## Objectifs
+J’ai travaillé sur les risques liés aux mots de passe et à la publication de données personnelles. J’ai appris à expliquer ce qu’un utilisateur peut changer dans ses habitudes pour mieux protéger ses comptes et ses informations.
 
-- Comprendre les risques numériques courants.
-- Identifier des pratiques dangereuses.
-- Découvrir les bases de l'hygiène informatique.
-- Appliquer des règles simples de cybersécurité.
-- Expliquer des bonnes pratiques de manière claire.
+### Répartition du travail
 
-## Travail réalisé
+Nous avons préparé la sensibilisation en groupe. Le diaporama et le lien vidéo sont les traces de cette restitution.
 
-Pendant cette SAE, j'ai travaillé sur la sensibilisation à la cybersécurité. J'ai découvert l'importance d'avoir de bons réflexes avec les mots de passe, les données personnelles et les usages numériques du quotidien.
+## Apprentissages critiques ciblés
 
-J'ai aussi compris que la sécurité informatique ne dépend pas seulement des outils techniques. Elle dépend aussi du comportement des utilisateurs et de leur capacité à repérer les situations à risque.
+**Administrer les réseaux et l’Internet · BUT 1**
 
-Cette SAE a aussi été une première expérience de travail en groupe. Elle m'a permis de prendre du recul sur l'organisation et l'investissement de chacun dans un projet.
+- **AC11.02**. *Comprendre l’architecture et les fondements des systèmes numériques, les principes du codage de l’information, des communications et de l’Internet*. J’ai abordé la partie liée aux usages d’Internet en expliquant ce que l’on expose quand on publie des informations personnelles. [Fiche nationale de la SAÉ, p. 68](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=68)
 
-## Compétences développées
+## Description réflexive de mon activité
 
-- Comprendre les risques numériques.
-- Identifier des pratiques dangereuses.
-- Appliquer des règles de base en cybersécurité.
-- Expliquer des bonnes pratiques simplement.
-- Prendre conscience de l'importance de la sécurité informatique.
-- Développer mon autonomie et mon organisation.
-- Travailler ma capacité à expliquer simplement un sujet technique.
-
-## Difficultés rencontrées
-
-Une difficulté possible dans cette SAE a été de transformer des notions de cybersécurité en messages simples à comprendre. Il fallait éviter d'être trop technique tout en restant clair et utile.
-
-Le travail en groupe a aussi demandé de l'organisation, surtout quand l'investissement n'était pas toujours le même entre les membres.
-
-## Ce que j'ai appris
-
-Cette SAE m'a permis de mieux comprendre les bases de l'hygiène informatique. J'ai appris que des gestes simples peuvent réduire beaucoup de risques, comme choisir un mot de passe plus solide, faire attention aux données publiées et adopter un comportement responsable en ligne.
+Ce qui m’a demandé de l’attention, c’était de passer d’une notion technique à un conseil que quelqu’un peut appliquer. Je peux prendre l’exemple d’un mot de passe réutilisé. Si le mot de passe d’un premier compte est compromis, l’utilisateur risque de perdre l’accès à d’autres comptes sur lesquels il utilise le même. En partant de ce cas concret, je peux expliquer pourquoi un mot de passe différent par compte change quelque chose pour lui.

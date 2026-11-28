@@ -17,13 +17,34 @@ Une maquette du carrefour **Poudrière / Riquewihr / Ingersheim, à Colmar**, po
 
 [← Retour au portfolio](../README.md)
 
-## Mon projet
+## Contexte et situation professionnelle
 
-Nous avons réalisé en binôme une simulation d’un carrefour de Colmar. Elle permet de comparer le passage d’une ambulance avec et sans optimisation des feux. Une première VM fait tourner la simulation et une seconde envoie la demande d’urgence.
+Avec Martin Le Lanno, j’ai répondu à une mise en situation d’appel d’offres. Nous devions montrer comment des feux pourraient faciliter le passage d’une ambulance. Nous avons choisi le carrefour de la route d’Ingersheim, de la rue de Riquewihr et de la rue de la Poudrière à Colmar. La maquette compare un passage avec le cycle habituel et un passage avec une préparation des feux et du trafic. [Bilan du projet](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/Bilan_Projet%20LE%20LANNO%20JUNG.pdf#page=1)
 
-Dans ma présentation, je détaille le passage du plan SVG aux trajectoires utilisées dans Python : lecture des repères, extraction des coordonnées et chargement depuis SQLite. La base `carrefour.db` fournit la géométrie des trajets ; `resultats.db` conserve les temps mesurés pendant les essais.
+### Ma contribution
 
-Ce projet m’a permis de relier un plan vectoriel à des données exploitables et de comprendre comment ces données alimentent une application graphique.
+J’ai relevé les besoins du client avec Martin pendant le QQOQCP, puis j’ai rédigé le contexte et la problématique et défini les critères de choix du carrefour. J’ai contacté la Ville de Colmar pour obtenir le plan DWG. J’ai proposé le SVG et préparé le plan en passant par le DXF, puis par Inkscape. J’ai tracé les trajectoires et travaillé sur l’extraction et la lecture de leurs coordonnées. J’ai conçu la logique de séparation entre `carrefour.db`, qui fournit la géométrie, et `resultats.db`, qui conserve les essais. J’ai participé à la définition de l’architecture client-serveur. J’ai aussi rédigé le premier compte rendu et réalisé la vidéo de démonstration.
+
+### Répartition du travail
+
+Martin a relevé les exigences du client, participé au QQOQCP, puis contribué aux règles des feux, au choix de Qt et à la préparation des tests. Il s’est surtout occupé du comportement des voitures, en particulier de leur arrêt au feu et de leur déplacement pour laisser passer l’ambulance. Le bilan lui attribue aussi le travail principal sur l’interface et la communication UDP. Il a rédigé le deuxième compte rendu.
+
+Nous avons défini les règles de priorité, testé les échanges entre les deux VM et rédigé ensemble le bilan final, le guide et le README. Nous avons écrit de courts blocs de code pour préciser la logique, puis utilisé l’IA pour assembler et compléter le programme. Nous avons présenté la maquette ensemble. [Organisation du binôme dans le bilan](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/Bilan_Projet%20LE%20LANNO%20JUNG.pdf#page=3) · [IAgraphie](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/IAGraphie%20LE%20LANNO%20JUNG.pdf)
+
+## Apprentissages critiques ciblés
+
+**Créer des outils et applications informatiques pour les R&T · BUT 2**
+
+- **AC23.03**. *Utiliser un protocole réseau pour programmer une application client/serveur*. J’ai participé à la définition du rôle de chaque machine. Dans notre version livrée, le client de la VM Véhicule envoie une demande `URGENCE` en JSON sur le port UDP 9999. La VM Carrefour traite la demande et renvoie un statut. [Fiche nationale de la SAÉ, p. 118](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=118) · [Envoi côté client](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/src/vehicule/client_urgence.py#L4-L22) · [Traitement côté carrefour](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/src/carrefour/simulation.py#L466-L478)
+- **AC23.05**. *Accéder à un ensemble de données depuis une application et/ou un site web*. J’ai travaillé sur le passage des tracés SVG aux données SQLite. L’application relit les segments dans l’ordre pour dessiner les chemins. À la fin d’un essai, elle enregistre notamment la durée, le mode et les paramètres de simulation. [Fiche nationale de la SAÉ, p. 118](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2023-12/r-seaux-et-t-l-communications-30876.pdf#page=118) · [Chargement des trajets](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/src/carrefour/simulation.py#L65-L107) · [Écriture d’un essai](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/src/carrefour/simulation.py#L197-L215)
+
+## Description réflexive de mon activité
+
+Le plan de la Ville me donnait la forme du carrefour. Il me fallait aussi des chemins que Python puisse faire suivre aux voitures. Dans Inkscape, j’ai utilisé des couleurs pour distinguer les itinéraires, les arrêts, les entrées et les sorties. L’extracteur lit les tracés et SQLite conserve l’ordre de leurs segments. Au chargement, le simulateur contrôle la présence des douze trajectoires et vérifie que chacune commence par la commande `M`, qui fixe sa position de départ. Il reconstruit ensuite les lignes et les courbes dans Qt.
+
+Je peux retrouver le trajet de l’ambulance dans la base. Le premier segment du **trajet 11** est une commande `M` au point **(816, 1096)** dans le repère du SVG. Ensuite, le programme lit les autres segments du même trajet dans l’ordre. J’ai retenu qu’un repère visuel simple peut servir de point de départ à un format de données que le programme peut contrôler. Pour une autre carte, je garderais la même structure de base et je referais les tracés. [Base des trajectoires](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/src/carrefour/carrefour.db) · [Reconstruction dans Qt](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/src/carrefour/simulation.py#L65-L107)
+
+Le code et l’installation étaient prêts avant la remise du bilan et de l’IAgraphie. Les deux documents ont pris plus de temps que prévu. Sur un prochain projet, je commencerais à noter mes choix et les échanges avec l’IA pendant les essais pour pouvoir terminer ces documents en même temps que la maquette. [Calendrier dans le bilan](https://github.com/mlelanno/SAE-R3.02/blob/6eb186ffe1df7ec5b13e4c59028529996d2fda73/Bilan_Projet%20LE%20LANNO%20JUNG.pdf#page=4)
 
 ## Deux VM pour une démonstration
 
