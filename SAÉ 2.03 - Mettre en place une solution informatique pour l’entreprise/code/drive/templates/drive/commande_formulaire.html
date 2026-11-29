@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'drive/style.css' %}">
+    <meta charset="UTF-8">
+    <title>Formulaire commande</title>
+</head>
+<body>
+    <h1>Saisie / modification d'une commande :</h1>
+
+    {% if not id %}
+        <form class="form" action="/drive/commande/traitement/" method="POST">
+    {% else %}
+        <form class="form" action="/drive/commande/sauvegarder/{{ id }}/" method="POST">
+    {% endif %}
+        {% csrf_token %}
+        {{ formulaire.as_p }}
+        <input class="bouton_submit" type="submit" value="Envoyer"/>
+    </form>
+
+    <a class="btn_generic" href="/drive/commandes/">Retour à la liste</a>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'drive/style.css' %}">
+    <meta charset="UTF-8">
+    <title>Fiche commande n°{{ commande.id }}</title>
+</head>
+<body>
+    <h1>Fiche de la commande n°{{ commande.id }}</h1>
+
+    <div class="traitement">
+        <ul>
+            <li>Client : <span>{{ commande.client }}</span></li>
+            <li>Date : <span>{{ commande.date }}</span></li>
+        </ul>
+    </div>
+
+    <h1>Produits de la commande</h1>
+
+    <table class="table_commande">
+        <thead>
+            <tr>
+                <th>Produit</th>
+                <th>Prix unitaire</th>
+                <th>Quantité</th>
+                <th>Sous-total</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for ligne in lignes %}
+                <tr>
+                    <td>{{ ligne.produit.nom }}</td>
+                    <td>{{ ligne.produit.prix }} €</td>
+                    <td>{{ ligne.quantite }}</td>
+                    <td>{{ ligne.sous_total }} €</td>
+                    <td><a href="/drive/ligne/supprimer/{{ ligne.id }}/">Retirer</a></td>
+                </tr>
+            {% endfor %}
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3"><strong>COÛT TOTAL</strong></td>
+                <td colspan="2"><strong>{{ commande.cout_total }} €</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <a class="btn_generic" href="/drive/commande/{{ commande.id }}/ligne/ajouter/">Ajouter un produit</a>
+    <a class="btn_generic" href="/drive/commandes/">Retour à la liste</a>
+</body>
+</html>

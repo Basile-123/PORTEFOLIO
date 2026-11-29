@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'drive/style.css' %}">
+    <meta charset="UTF-8">
+    <title>Liste des commandes</title>
+</head>
+<body>
+    <h1>Liste des commandes du Drive</h1>
+
+    <a class="btn_generic" href="/drive/commande/ajouter/">Nouvelle commande</a>
+
+    <main class="flex_conteneur_all">
+        {% for commande in liste %}
+            <div class="traitement">
+                <div class="flex_item_all">
+                    <ul>
+                        <li>Commande n° <span>{{ commande.id }}</span></li>
+                        <li>Client : <span>{{ commande.client }}</span></li>
+                        <li>Date : <span>{{ commande.date }}</span></li>
+                        <li>Coût total : <span>{{ commande.cout_total }} €</span></li>
+                    </ul>
+                </div>
+                <div class="boutons_all">
+                    <a href="/drive/commande/{{ commande.id }}/">Fiche / détails</a>
+                    <a href="/drive/commande/modifier/{{ commande.id }}/">Modifier</a>
+                    <a href="/drive/commande/supprimer/{{ commande.id }}/">Supprimer</a>
+                </div>
+            </div>
+        {% endfor %}
+    </main>
+</body>
+</html>

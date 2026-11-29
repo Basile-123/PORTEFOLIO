@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'drive/style.css' %}">
+    <meta charset="UTF-8">
+    <title>Ajouter un produit</title>
+</head>
+<body>
+    <h1>Ajouter un produit à la commande n°{{ commande.id }}</h1>
+
+    <form class="form" action="/drive/commande/{{ commande.id }}/ligne/traitement/" method="POST">
+        {% csrf_token %}
+        {{ formulaire.as_p }}
+        <input class="bouton_submit" type="submit" value="Ajouter"/>
+    </form>
+
+    <a class="btn_generic" href="/drive/commande/{{ commande.id }}/">Retour à la fiche</a>
+</body>
+</html>

@@ -1,0 +1,127 @@
+/* Style repris du mémento R2.09 - thème vert Drive */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #2e7d32;
+    text-align: center;
+}
+
+a { color: #2e7d32; }
+
+.btn_generic {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    margin: 10px auto;
+    padding: 10px 20px;
+    border: none;
+    background-color: #4caf50;
+    border-radius: 5px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
+
+.bouton_submit {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form {
+    max-width: 600px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #c8e6c9;
+}
+
+.form p { margin-bottom: 12px; }
+
+.form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.class_css_input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #a0a0a0;
+    border-radius: 4px;
+}
+
+.flex_conteneur_all {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    margin: 0 auto;
+}
+
+.traitement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    border: 2px solid #c8e6c9;
+    border-radius: 8px;
+    margin: 10px;
+    padding: 15px;
+    min-width: 400px;
+}
+
+.flex_item_all ul {
+    list-style: none;
+    padding: 0;
+}
+
+.flex_item_all li { margin: 4px 0; }
+
+.flex_item_all span { font-weight: bold; color: #2e7d32; }
+
+.boutons_all {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.boutons_all a {
+    display: inline-block;
+    padding: 6px 10px;
+    margin: 5px;
+    background-color: #4caf50;
+    color: white;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.table_commande {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+.table_commande th, .table_commande td {
+    border: 1px solid #c8e6c9;
+    padding: 10px;
+    text-align: center;
+}
+
+.table_commande th { background-color: #4caf50; color: white; }
+
+.table_commande tfoot td { background-color: #e8f5e9; font-size: 1.1em; }
